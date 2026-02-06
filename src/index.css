@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%
+  }
+
+  .dark {
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%
+  }
+}
+
+
+
+img {
+  object-position: top;
+}
+
+.fixed {
+  position: fixed;
+}
+
+/* Dynamic Action Icon Sizes */
+:root {
+  --icon-size-mobile: 96px;
+  --icon-size-tablet: 64px;
+  --icon-size-desktop: 32px;
+  --icon-inner-mobile: 38px;
+  --icon-inner-tablet: 26px;
+  --icon-inner-desktop: 16px;
+}
+
+.action-icon-btn {
+  min-width: var(--icon-size-mobile);
+  min-height: var(--icon-size-mobile);
+  padding: calc(var(--icon-size-mobile) * 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1rem;
+  transition: all 0.15s;
+}
+
+.action-icon-svg {
+  width: var(--icon-inner-mobile);
+  height: var(--icon-inner-mobile);
+}
+
+/* Tablet (768px - 1024px) */
+@media (min-width: 768px) {
+  .action-icon-btn {
+    min-width: var(--icon-size-tablet);
+    min-height: var(--icon-size-tablet);
+    padding: calc(var(--icon-size-tablet) * 0.15);
+    border-radius: 0.75rem;
+  }
+  .action-icon-svg {
+    width: var(--icon-inner-tablet);
+    height: var(--icon-inner-tablet);
+  }
+}
+
+/* Desktop (>1024px) */
+@media (min-width: 1024px) {
+  .action-icon-btn {
+    min-width: var(--icon-size-desktop);
+    min-height: var(--icon-size-desktop);
+    padding: calc(var(--icon-size-desktop) * 0.15);
+    border-radius: 0.375rem;
+  }
+  .action-icon-svg {
+    width: var(--icon-inner-desktop);
+    height: var(--icon-inner-desktop);
+  }
+}
